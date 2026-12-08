@@ -170,7 +170,7 @@ def main():
     if scenario=='Risk exception': data['pep']=True; data['sanctions_match']=True
     if scenario=='Confirmed synthetic fraud': data['confirmed_fraud']=True
     if scenario=='Create custom': data['name']='Synthetic New Customer'
-    upload=st.file_uploader('Upload synthetic case JSON',type=['json'],accept_mulitple_files=True)
+    upload=st.file_uploader('Upload synthetic case JSON',type=['json'])
     if upload:
         try: data=Case.model_validate_json(upload.getvalue()).model_dump(mode='json')
         except Exception as exc: st.error('Invalid upload: '+str(exc)); return
