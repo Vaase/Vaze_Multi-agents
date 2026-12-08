@@ -1,0 +1,99 @@
+[
+  {
+    "name": "Synthetic Customer A",
+    "dob": "1990-01-01",
+    "identity_number": "DEMO-001",
+    "address": "Demo Street 1",
+    "employment": "Demo Company",
+    "document_name": "Synthetic Customer A",
+    "document_dob": "1990-01-01",
+    "document_identity": "DEMO-001",
+    "document_address": "Demo Street 1",
+    "documents": [
+      "identity",
+      "address",
+      "employment"
+    ],
+    "pep": false,
+    "sanctions_match": false,
+    "high_risk_jurisdiction": false,
+    "source_of_funds_verified": true
+  },
+  {
+    "name": "Synthetic Customer A",
+    "dob": "1990-01-01",
+    "identity_number": "DEMO-001",
+    "address": "Demo Street 1",
+    "employment": "Demo Company",
+    "document_name": "Synthetic Customer A",
+    "document_dob": "1990-01-01",
+    "document_identity": "DEMO-001",
+    "document_address": "Demo Street 1",
+    "documents": [],
+    "pep": false,
+    "sanctions_match": false,
+    "high_risk_jurisdiction": false,
+    "source_of_funds_verified": true
+  },
+  {
+    "name": "Synthetic Customer A",
+    "dob": "1990-01-01",
+    "identity_number": "DEMO-001",
+    "address": "Demo Street 1",
+    "employment": "Demo Company",
+    "document_name": "Synthetic B",
+    "document_dob": "1990-01-01",
+    "document_identity": "DEMO-001",
+    "document_address": "Demo Street 1",
+    "documents": [
+      "identity",
+      "address",
+      "employment"
+    ],
+    "pep": false,
+    "sanctions_match": false,
+    "high_risk_jurisdiction": false,
+    "source_of_funds_verified": true
+  },
+  {
+    "name": "Synthetic Customer A",
+    "dob": "1990-01-01",
+    "identity_number": "DEMO-001",
+    "address": "Demo Street 1",
+    "employment": "Demo Company",
+    "document_name": "Synthetic Customer A",
+    "document_dob": "1990-01-01",
+    "document_identity": "DEMO-001",
+    "document_address": "Demo Street 1",
+    "documents": [
+      "identity",
+      "address",
+      "employment"
+    ],
+    "pep": true,
+    "sanctions_match": false,
+    "high_risk_jurisdiction": false,
+    "source_of_funds_verified": true
+  },
+  {
+    "name": "Synthetic Customer A",
+    "dob": "1990-01-01",
+    "identity_number": "DEMO-001",
+    "address": "Demo Street 1",
+    "employment": "Demo Company",
+    "document_name": "Synthetic Customer A",
+    "document_dob": "1990-01-01",
+    "document_identity": "DEMO-001",
+    "document_address": "Demo Street 1",
+    "documents": [
+      "identity",
+      "address",
+      "employment"
+    ],
+    "pep": false,
+    "sanctions_match": false,
+    "high_risk_jurisdiction": false,
+    "source_of_funds_verified": true,
+    "confirmed_fraud": true
+  }
+]
